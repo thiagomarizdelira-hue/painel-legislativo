@@ -1,9 +1,9 @@
 # Última atualização dos dados
 
-2026-12-21T10:00:02+00:00
+2026-12-28T20:00:51+00:00
 
 - Deputados em exercício: 513
-- Projetos (legislatura atual): 20926
-- Aprovados: 574
-- Leis: 171
-- Emendas: 17895
+- Projetos (legislatura atual): 20357
+- Aprovados: 554
+- Leis: 165
+- Emendas: 16867
